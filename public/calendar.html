@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Tracker - Calendar</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <h1>✈️ Family Travel Tracker</h1>
+      <ul class="nav-links">
+        <li><a href="/">Bookings</a></li>
+        <li><a href="/calendar.html" class="active">Calendar</a></li>
+        <li><a href="/canceled.html">Canceled</a></li>
+        <li><a href="/admin.html">Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container" style="padding: 2rem 1rem;">
+      <div class="flex-between mb-4">
+        <h1 id="calendarTitle" style="font-size: 1.875rem; font-weight: 700; color: #111827;"></h1>
+        <div class="flex gap-2">
+          <button onclick="previousMonth()" class="btn btn-secondary">← Previous</button>
+          <button onclick="goToToday()" class="btn btn-secondary">Today</button>
+          <button onclick="nextMonth()" class="btn btn-secondary">Next →</button>
+        </div>
+      </div>
+
+      <div id="calendar" class="calendar">
+        <div class="calendar-header">
+          <div>Sun</div>
+          <div>Mon</div>
+          <div>Tue</div>
+          <div>Wed</div>
+          <div>Thu</div>
+          <div>Fri</div>
+          <div>Sat</div>
+        </div>
+        <div class="calendar-grid" id="calendarGrid">
+          <div class="loading">Loading calendar...</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/calendar.js"></script>
+</body>
+</html>

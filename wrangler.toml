@@ -1,0 +1,13 @@
+name = "travel-tracker"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "travel-tracker-db"
+database_id = "48c6781b-955d-4ed2-a067-6b7006c63980"
+
+# Assets binding for static files
+[assets]
+directory = "./public"

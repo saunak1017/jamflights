@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Tracker - Canceled Bookings</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <h1>✈️ Family Travel Tracker</h1>
+      <ul class="nav-links">
+        <li><a href="/">Bookings</a></li>
+        <li><a href="/calendar.html">Calendar</a></li>
+        <li><a href="/canceled.html" class="active">Canceled</a></li>
+        <li><a href="/admin.html">Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container" style="padding: 2rem 1rem;">
+      <h1 class="mb-4" style="font-size: 1.875rem; font-weight: 700; color: #111827;">Canceled Bookings</h1>
+
+      <div id="canceledList">
+        <div class="loading">Loading canceled bookings...</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/canceled.js"></script>
+</body>
+</html>
